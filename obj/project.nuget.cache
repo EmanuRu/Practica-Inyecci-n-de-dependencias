@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "B/q97uZrCAs=",
+  "success": true,
+  "projectFilePath": "D:\\c# asp net core\\.net 6 ejercicios\\empesando dede 0\\semana 4\\proyecto3\\IntectandoDependencias\\IntectandoDependencias.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\emanu\\.nuget\\packages\\microsoft.visualstudio.azure.containers.tools.targets\\1.22.1\\microsoft.visualstudio.azure.containers.tools.targets.1.22.1.nupkg.sha512"
+  ],
+  "logs": []
+}
